@@ -1,0 +1,1107 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Buku RAT Digital 2025 — KPRI "WARGA" SMEA Negeri Purbalingga</title>
+  <!-- Load Tailwind CSS for responsive layout helpers -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #eefaff;
+      --card: #ffffff;
+      --ink: #06303b;
+      --mut: #466772;
+      --main: #005267;
+      --main-light: #007f99;
+      --on: #ffffff;
+      --gold: #b86e00;
+      --gold-accent: #ffc629;
+      --border-soft: rgba(6, 48, 59, 0.10);
+      --nav-bg: rgba(255, 255, 255, 0.92);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0e1c19;
+        --card: #172a26;
+        --ink: #e8f1ee;
+        --mut: #9db5ae;
+        --main: #4fbfa6;
+        --main-light: #2a7f6d;
+        --on: #06201a;
+        --gold: #f0b63c;
+        --gold-accent: #ffc629;
+        --border-soft: rgba(232, 241, 238, 0.12);
+        --nav-bg: rgba(23, 42, 38, 0.92);
+        color-scheme: dark;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 16px;
+      padding-bottom: 100px; /* space for sticky bottom nav */
+    }
+
+    .fade-in {
+      animation: fadeInUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .serif-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      line-height: 1.25;
+    }
+
+    .card-section {
+      background-color: var(--card);
+      border-radius: 16px;
+      padding: 20px;
+      margin: 14px 0;
+      box-shadow: 0 8px 24px rgba(0, 82, 103, 0.06);
+      border: 1px solid var(--border-soft);
+    }
+
+    .cover-card {
+      background: linear-gradient(150deg, #005267, #007f99);
+      color: #ffffff;
+      text-align: center;
+      border-radius: 18px;
+      padding: 28px 20px;
+      margin: 14px 0;
+      border-bottom: 8px solid #ffc629;
+      box-shadow: 0 12px 30px rgba(0, 82, 103, 0.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover-card::before {
+      content: '';
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: rgba(255, 198, 41, 0.12);
+      pointer-events: none;
+    }
+
+    .cover-card h1 {
+      color: #ffd65a;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin: 10px 0;
+      line-height: 1.22;
+    }
+
+    .section-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--main);
+      border-left: 5px solid #ffc629;
+      padding-left: 10px;
+      margin: 0 0 14px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .big-amount {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin: 4px 0 12px 0;
+      letter-spacing: -0.02em;
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 12px 14px;
+      margin: 6px 0 12px 0;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-soft);
+      background-color: var(--bg);
+      color: var(--ink);
+      font-size: 0.98rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .input-field:focus {
+      border-color: var(--main);
+      box-shadow: 0 0 0 3px rgba(0, 82, 103, 0.15);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, var(--main), var(--main-light));
+      color: var(--on);
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 82, 103, 0.2);
+      transition: transform 0.12s, opacity 0.2s;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.94;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-gold {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #ffc629, #f5b301);
+      color: #06303b;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(255, 198, 41, 0.35);
+      transition: transform 0.12s, filter 0.2s;
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.04);
+    }
+
+    .btn-gold:active {
+      transform: scale(0.98);
+    }
+
+    .btn-ghost-light {
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-ghost-light:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-outline {
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: 1.5px solid var(--main);
+      background-color: transparent;
+      color: var(--main);
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(0, 82, 103, 0.08);
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .data-table td {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 0.94rem;
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .data-table td + td {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      padding-left: 10px;
+      white-space: nowrap;
+    }
+
+    /* Comparative Bar Chart */
+    .chart-group {
+      margin-bottom: 14px;
+    }
+    .chart-group:last-child {
+      margin-bottom: 0;
+    }
+    .chart-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 3px 0;
+      font-size: 0.78rem;
+      color: var(--mut);
+    }
+    .bar-year {
+      width: 34px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .bar-track {
+      flex: 1;
+      height: 10px;
+      background-color: var(--border-soft);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 99px;
+      transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .bar-fill-2024 {
+      background-color: #7ca3ad;
+    }
+    .bar-fill-2025 {
+      background: linear-gradient(90deg, var(--main), #ffc629);
+    }
+    .bar-val {
+      width: 68px;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    /* Horizontal scroll gallery */
+    .album-scroll {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .album-scroll::-webkit-scrollbar {
+      height: 6px;
+    }
+    .album-scroll::-webkit-scrollbar-thumb {
+      background-color: var(--border-soft);
+      border-radius: 99px;
+    }
+    .album-card {
+      flex: 0 0 80%;
+      scroll-snap-align: start;
+      margin: 0;
+      cursor: pointer;
+    }
+    .album-thumb-wrap {
+      position: relative;
+      height: 160px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #005267, #007f99);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    .album-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .album-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      text-align: center;
+      padding: 12px;
+    }
+    .album-caption {
+      font-size: 0.84rem;
+      color: var(--mut);
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    /* Lightbox modal */
+    #lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 20, 26, 0.92);
+      backdrop-filter: blur(6px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 16px;
+    }
+    .lb-media {
+      width: 100%;
+      max-width: 500px;
+      height: 300px;
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      background: linear-gradient(135deg, #005267, #007f99);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lb-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 99px;
+      padding: 10px 18px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lb-btn:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    /* Accordion details */
+    details {
+      border-bottom: 1px solid var(--border-soft);
+      padding: 10px 0;
+    }
+    details:last-child {
+      border-bottom: none;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.98rem;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: var(--ink);
+    }
+    summary::-webkit-details-marker {
+      display: none;
+    }
+    summary::after {
+      content: '+';
+      font-size: 1.25rem;
+      color: var(--main);
+      font-weight: 700;
+    }
+    details[open] summary::after {
+      content: '−';
+    }
+    .details-body {
+      padding-top: 10px;
+      font-size: 0.91rem;
+      color: var(--ink);
+    }
+
+    /* Sticky Bottom Navigation */
+    #bottomNav {
+      position: fixed;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 24px);
+      max-width: 508px;
+      background-color: var(--nav-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 8px 6px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+      z-index: 40;
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--mut);
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 10px;
+      transition: color 0.2s, background 0.2s;
+    }
+    .nav-item:hover, .nav-item.active {
+      color: var(--main);
+      background: rgba(0, 82, 103, 0.08);
+    }
+    .nav-item span.icon {
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    /* Questionnaire Pills */
+    .radio-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .radio-pills label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 9px 6px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-soft);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .radio-pills input {
+      display: none;
+    }
+    .radio-pills input:checked + span {
+      color: var(--main);
+    }
+    .radio-pills label:has(input:checked) {
+      border-color: var(--main);
+      background: rgba(0, 82, 103, 0.1);
+      color: var(--main);
+    }
+
+    /* Toast message box */
+    #toastBox {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background-color: #06303b;
+      color: #ffffff;
+      padding: 11px 20px;
+      border-radius: 99px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 60;
+      max-width: 90vw;
+      text-align: center;
+    }
+    #toastBox.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Print Styles */
+    @media print {
+      #bottomNav, #btnHadir, #btnPrint, #btnKeluar, #usulSection, #toastBox, #lightbox {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+        color: #000;
+      }
+      main {
+        max-width: 100%;
+        padding: 0;
+      }
+      .card-section, .cover-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        page-break-inside: avoid;
+      }
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- LAYAR 1: LOGIN -->
+    <div id="loginScreen" class="fade-in">
+      <section class="cover-card">
+        <p class="text-xs uppercase tracking-widest opacity-90 font-semibold">Rapat Anggota Tahunan</p>
+        <h1>KPRI "WARGA"<br>SMEA Negeri Purbalingga</h1>
+        <p class="text-base font-medium opacity-95 mt-2">Tutup Tahun Buku 2025</p>
+        <div class="mt-4 inline-block px-3 py-1 rounded-full text-xs font-semibold" style="background: rgba(255,255,255,0.18);">
+          Badan Hukum No. 9246a/BH/PAD/KWK.11/XI/96
+        </div>
+      </section>
+
+      <section class="card-section">
+        <h2 class="section-heading">🔐 Buka Buku Anda</h2>
+        <div>
+          <label for="inputNak" class="block text-sm font-semibold">Nomor Anggota (NAK)</label>
+          <input id="inputNak" class="input-field" inputmode="numeric" placeholder="Contoh: 105">
+        </div>
+        <div>
+          <label for="inputPin" class="block text-sm font-semibold">PIN (6 angka)</label>
+          <input id="inputPin" class="input-field" type="password" inputmode="numeric" maxlength="6" placeholder="123456">
+        </div>
+        <button id="btnBuka" class="btn-primary mt-1">Buka Buku</button>
+        <button id="btnDemo" class="btn-outline mt-2.5">Masuk sebagai Demo (NAK 105 - Dra. Sri Mularsih)</button>
+
+        <p id="errMsg" role="alert" class="text-sm font-medium mt-3" style="color: #dc2626;"></p>
+
+        <div class="mt-4 p-3 rounded-xl text-xs" style="background-color: var(--bg); color: var(--mut);">
+          <strong>Info Akses:</strong> Seluruh 91 anggota dapat masuk menggunakan <b>NAK masing-masing</b> (25–258) dengan PIN default <b>123456</b>.
+        </div>
+      </section>
+    </div>
+
+    <!-- LAYAR 2: ISI BUKU RAT DIGITAL -->
+    <div id="contentScreen" class="fade-in" hidden>
+      <!-- BERANDA / KARTU UNDANGAN PERSONAL -->
+      <section id="sec-beranda" class="cover-card">
+        <p class="text-sm opacity-90">Kepada Yth.</p>
+        <h1 id="dispNama">Dra. Sri Mularsih</h1>
+        <p class="text-sm font-medium opacity-95 mb-4">Anggota Nomor (NAK): <span id="dispNak" class="font-bold">105</span></p>
+
+        <div class="p-3.5 rounded-xl mb-4 text-sm" style="background: rgba(0, 0, 0, 0.2);">
+          <p class="font-bold text-base">Sabtu, 24 Januari 2026, 08.00 WIB – selesai</p>
+          <p class="opacity-90 mt-1">Wisma Asri (Tien Cathering)<br>Jl. Ketuhu No. 48 Purbalingga</p>
+          <p id="countdownText" class="mt-2 font-semibold text-xs uppercase tracking-wider" style="color: #ffd65a;"></p>
+        </div>
+
+        <button id="btnHadir" class="btn-gold mb-2.5">Konfirmasi Hadir</button>
+        <div class="grid grid-cols-2 gap-2">
+          <button id="btnPrint" class="btn-ghost-light">🖨️ Cetak / PDF</button>
+          <button id="btnKeluar" class="btn-ghost-light">🚪 Keluar</button>
+        </div>
+      </section>
+
+      <!-- KEUANGAN / DKA 2025 -->
+      <section id="sec-keuangan" class="card-section">
+        <h2 class="section-heading">💰 DKA 2025 Anda</h2>
+        <p class="big-amount" id="dispDkaTotal">Rp2.965.269</p>
+        <table class="data-table">
+          <tr>
+            <td>DKA Jasa (40%)</td>
+            <td id="dispDkaJasa">Rp1.582.844</td>
+          </tr>
+          <tr>
+            <td>DKA Simpanan (60%)</td>
+            <td id="dispDkaSimpan">Rp1.382.426</td>
+          </tr>
+        </table>
+        <p class="mt-3 text-xs leading-relaxed" style="color: var(--mut);">
+          Referensi SHU Tahun 2024 diterima: <strong id="dispShu24" style="color: var(--ink);">Rp599.166</strong>
+          <span class="block mt-1">(Rincian SHU 2025 per anggota dihitung dari alokasi Jasa Anggota 30% &amp; Jasa Simpanan 20%).</span>
+        </p>
+      </section>
+
+      <!-- SIMPANAN & PINJAMAN -->
+      <section class="card-section">
+        <h2 class="section-heading">🏦 Simpanan &amp; Pinjaman Anda</h2>
+        <table class="data-table">
+          <tr>
+            <td>Simpanan Pokok (SP)</td>
+            <td id="dispSp">Rp15.000</td>
+          </tr>
+          <tr>
+            <td>Simpanan Wajib (SW)</td>
+            <td id="dispSw">Rp38.461.000</td>
+          </tr>
+          <tr>
+            <td>Simpanan Manasuka (SWK 2024)</td>
+            <td id="dispSwk">Rp9.927.129</td>
+          </tr>
+          <tr>
+            <td>Simpanan Hari Raya (SHR)</td>
+            <td id="dispShr">Rp0</td>
+          </tr>
+          <tr>
+            <td><strong>Total Simpanan</strong></td>
+            <td><strong id="dispTotalSimp" style="color: var(--main);">Rp48.403.129</strong></td>
+          </tr>
+          <tr>
+            <td>Sisa Pinjaman</td>
+            <td id="dispPinj" style="color: var(--gold); font-weight: 700;">Rp102.500.000</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- KOPERASI KITA DENGAN GRAFIK BATANG -->
+      <section id="sec-koperasi" class="card-section">
+        <h2 class="section-heading">📊 Koperasi Kita (2024 vs 2025)</h2>
+
+        <div class="chart-group">
+          <div class="chart-label">
+            <span>Aset (Total Aktiva)</span>
+            <span style="color: var(--mut); font-size: 0.78rem;">Rp3,12 M → Rp3,10 M</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2024</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2024" style="width: 100%;"></div></div>
+            <span class="bar-val">Rp3,12 M</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2025</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2025" style="width: 99.4%;"></div></div>
+            <span class="bar-val">Rp3,10 M</span>
+          </div>
+        </div>
+
+        <div class="chart-group">
+          <div class="chart-label">
+            <span>Pendapatan (sebelum PPh)</span>
+            <span style="color: var(--mut); font-size: 0.78rem;">Rp176,70 jt → Rp174,65 jt</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2024</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2024" style="width: 100%;"></div></div>
+            <span class="bar-val">Rp176,70 jt</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2025</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2025" style="width: 98.8%;"></div></div>
+            <span class="bar-val">Rp174,65 jt</span>
+          </div>
+        </div>
+
+        <div class="chart-group">
+          <div class="chart-label">
+            <span>SHU (setelah PPh)</span>
+            <span style="color: var(--main); font-size: 0.78rem;">Rp38,63 jt → Rp38,95 jt ▲</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2024</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2024" style="width: 99.2%;"></div></div>
+            <span class="bar-val">Rp38,63 jt</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2025</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2025" style="width: 100%;"></div></div>
+            <span class="bar-val">Rp38,95 jt</span>
+          </div>
+        </div>
+
+        <div class="chart-group">
+          <div class="chart-label">
+            <span>Jumlah Anggota</span>
+            <span style="color: var(--mut); font-size: 0.78rem;">96 → 91 orang</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2024</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2024" style="width: 100%;"></div></div>
+            <span class="bar-val">96 orang</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-year">2025</span>
+            <div class="bar-track"><div class="bar-fill bar-fill-2025" style="width: 94.8%;"></div></div>
+            <span class="bar-val">91 orang</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ALBUM FOTO KILAS BALIK -->
+      <section id="sec-album" class="card-section">
+        <h2 class="section-heading">📸 Kilas Balik RAT Tutup Buku 2025</h2>
+        <div class="album-scroll" id="albumContainer"></div>
+        <p class="text-xs mt-2 text-center" style="color: var(--mut);">← Geser &amp; ketuk foto untuk memperbesar →</p>
+      </section>
+
+      <!-- BUKU LENGKAP (ACCORDION) -->
+      <section id="sec-laporan" class="card-section">
+        <h2 class="section-heading">📋 Buku Lengkap</h2>
+
+        <details>
+          <summary>Laporan Pengurus</summary>
+          <div class="details-body space-y-2">
+            <p><strong>Keanggotaan:</strong> 91 orang (45 pria, 46 wanita); 9 keluar dan 4 masuk selama 2025.</p>
+            <p><strong>Pengurus 2025–2027:</strong> Ketua <b>Agung Pamuji, S.Pd</b>; Sekretaris <b>Nur Romlah, S.Pd</b>; Bendahara <b>Sudiyarti, S.Pd</b>; Pembantu <b>Teti Ma'arifatun</b>.</p>
+            <p><strong>Usaha Simpan Pinjam:</strong> Bunga <b>0,7% menurun/bln</b>. Total penyaluran pinjaman 2025 sebesar <b>Rp1.895.976.370</b>.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Laporan Pengawas</summary>
+          <div class="details-body space-y-2">
+            <p><strong>Pengawas:</strong> <b>Dra. Sri Mularsih</b> &amp; <b>Sepudin Zupri, S.Kom</b>.</p>
+            <table class="data-table mt-1">
+              <tr><td>Likuiditas (Quick Ratio)</td><td><strong>785,18%</strong></td></tr>
+              <tr><td>Solvabilitas</td><td><strong>104,26%</strong></td></tr>
+              <tr><td>Rentabilitas</td><td><strong>2,00%</strong></td></tr>
+            </table>
+            <p><strong>Saran Pengawas:</strong> Digitalisasi pembukuan, ketertiban setor bagi anggota yang membayar sendiri, dan diklat koperasi untuk regenerasi pengurus.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Neraca dan Laporan SHU 2025</summary>
+          <div class="details-body">
+            <table class="data-table">
+              <tr><td>Kas &amp; Bank</td><td>Rp1.029.534.568</td></tr>
+              <tr><td>Piutang Angsuran</td><td>Rp2.052.313.494</td></tr>
+              <tr><td>Total Aktiva / Pasiva</td><td>Rp3.103.848.064</td></tr>
+              <tr><td>Pendapatan Bunga</td><td>Rp167.927.143</td></tr>
+              <tr><td>Biaya Usaha</td><td>Rp134.930.000</td></tr>
+              <tr><td>PPh (0,5%)</td><td>Rp774.636</td></tr>
+              <tr><td>Jasa Bank (sudah kena PPh)</td><td>Rp6.724.903</td></tr>
+              <tr><td><strong>SHU 2025</strong></td><td><strong style="color: var(--gold);">Rp38.947.411</strong></td></tr>
+            </table>
+          </div>
+        </details>
+
+        <details>
+          <summary>Rencana Kerja &amp; Anggaran 2026</summary>
+          <div class="details-body space-y-2">
+            <p><strong>Program Utama:</strong> SHR &amp; SW Rp200.000/bln, DKA 0,4%, jasa USP 0,6%, serta rencana tenor pinjaman hingga 8 tahun (maks. 5× simpanan).</p>
+            <table class="data-table mt-1">
+              <tr><td>Pendapatan (sebelum PPh)</td><td>Rp158.614.307</td></tr>
+              <tr><td>Rencana Biaya</td><td>Rp118.540.000</td></tr>
+              <tr><td><strong>Target SHU (setelah PPh)</strong></td><td><strong style="color: var(--main);">Rp39.313.735</strong></td></tr>
+            </table>
+          </div>
+        </details>
+      </section>
+
+      <!-- KUESIONER / USUL -->
+      <section id="usulSection" class="card-section">
+        <h2 class="section-heading">✉️ Usul atau Pertanyaan (Kuesioner)</h2>
+        <p class="text-xs mb-2 font-semibold" style="color: var(--mut);">Tanggapan atas Laporan Pengurus, Pengawas &amp; RAPB 2026:</p>
+        <div class="radio-pills">
+          <label><input type="radio" name="tanggapan" value="Setuju" checked><span>Setuju</span></label>
+          <label><input type="radio" name="tanggapan" value="Setuju dengan catatan"><span>Dengan Catatan</span></label>
+          <label><input type="radio" name="tanggapan" value="Menolak"><span>Menolak</span></label>
+        </div>
+        <textarea id="inputUsul" class="input-field" rows="3" placeholder="Tulis saran, usul, atau pertanyaan Anda di sini..."></textarea>
+        <button id="btnKirim" class="btn-primary">Kirim Usul</button>
+      </section>
+    </div>
+  </main>
+
+  <!-- STICKY BOTTOM NAVIGATION (hanya muncul setelah login) -->
+  <nav id="bottomNav" aria-label="Navigasi Cepat" hidden>
+    <a href="#sec-beranda" class="nav-item active"><span class="icon">🏠</span><span>Beranda</span></a>
+    <a href="#sec-keuangan" class="nav-item"><span class="icon">💰</span><span>Keuangan</span></a>
+    <a href="#sec-koperasi" class="nav-item"><span class="icon">📊</span><span>Koperasi</span></a>
+    <a href="#sec-album" class="nav-item"><span class="icon">📸</span><span>Album</span></a>
+    <a href="#sec-laporan" class="nav-item"><span class="icon">📋</span><span>Laporan</span></a>
+  </nav>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" hidden>
+    <div class="lb-media" id="lbMedia"></div>
+    <p id="lbCaption" class="text-white text-sm text-center mt-3 max-w-md font-medium"></p>
+    <div class="flex items-center gap-3 mt-4">
+      <button id="lbPrev" class="lb-btn">← Sebelumnya</button>
+      <button id="lbClose" class="lb-btn" style="background: rgba(255,198,41,0.9); color: #06303b;">Tutup</button>
+      <button id="lbNext" class="lb-btn">Berikutnya →</button>
+    </div>
+  </div>
+
+  <!-- TOAST MESSAGE BOX -->
+  <div id="toastBox" role="status" aria-live="polite"></div>
+
+  <script>
+    const $ = id => document.getElementById(id);
+
+    // Custom toast notification
+    let toastTimer;
+    function showToast(msg) {
+      const box = $('toastBox');
+      box.textContent = msg;
+      box.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => box.classList.remove('show'), 2800);
+    }
+
+    // Data lengkap 91 anggota KPRI "WARGA" SMEA Negeri Purbalingga (Tutup Buku 2025)
+    const anggotaDemo = {
+      '25':{nama:'Drs. Sukamto, M.Pd',dka:'Rp1.226.477',dkaJ:'Rp0',dkaS:'Rp1.226.477',shu24:'Rp137.172',sp:'Rp15.000',sw:'Rp39.095.800',swk:'Rp3.745.158',shr:'Rp86.900',tot:'Rp42.942.858',pinj:'Rp0'},
+      '42':{nama:'Dra. Setiyani Darmastuti, M.Pd',dka:'Rp2.494.685',dkaJ:'Rp898.915',dkaS:'Rp1.595.769',shu24:'Rp365.144',sp:'Rp15.000',sw:'Rp38.835.800',swk:'Rp13.422.173',shr:'Rp3.600.000',tot:'Rp55.872.973',pinj:'Rp1.411.634'},
+      '44':{nama:'Sri Pinuji Handayani, S.Pd, M.Pd',dka:'Rp1.277.265',dkaJ:'Rp0',dkaS:'Rp1.277.265',shu24:'Rp133.670',sp:'Rp15.000',sw:'Rp38.835.800',swk:'Rp4.970.305',shr:'Rp900.000',tot:'Rp44.721.105',pinj:'Rp0'},
+      '45':{nama:'Drs. Edy Sinarno',dka:'Rp1.220.424',dkaJ:'Rp0',dkaS:'Rp1.220.424',shu24:'Rp126.344',sp:'Rp15.000',sw:'Rp38.835.800',swk:'Rp3.880.134',shr:'Rp0',tot:'Rp42.730.934',pinj:'Rp0'},
+      '55':{nama:'Drs. Pujo Atmoko',dka:'Rp2.521.182',dkaJ:'Rp1.218.482',dkaS:'Rp1.302.700',shu24:'Rp435.678',sp:'Rp15.000',sw:'Rp38.807.000',swk:'Rp6.789.680',shr:'Rp0',tot:'Rp45.611.680',pinj:'Rp63.998.329'},
+      '58':{nama:'Dra. Siti Sofiati',dka:'Rp1.793.404',dkaJ:'Rp453.162',dkaS:'Rp1.340.242',shu24:'Rp366.883',sp:'Rp15.000',sw:'Rp38.807.000',swk:'Rp3.604.139',shr:'Rp4.500.000',tot:'Rp46.926.139',pinj:'Rp31.418.193'},
+      '59':{nama:'Drs. Teguh Sugiantoro, M.Pd',dka:'Rp1.238.793',dkaJ:'Rp245.286',dkaS:'Rp993.506',shu24:'Rp132.814',sp:'Rp15.000',sw:'Rp32.933.900',swk:'Rp1.836.928',shr:'Rp0',tot:'Rp34.785.828',pinj:'Rp7.000.000'},
+      '63':{nama:'Drs. Sahir',dka:'Rp2.929.563',dkaJ:'Rp1.572.630',dkaS:'Rp1.356.934',shu24:'Rp553.984',sp:'Rp15.000',sw:'Rp38.741.000',swk:'Rp8.754.576',shr:'Rp0',tot:'Rp47.510.576',pinj:'Rp61.607.229'},
+      '64':{nama:'Drs. Darimun, M.Pd',dka:'Rp2.746.248',dkaJ:'Rp1.424.329',dkaS:'Rp1.321.920',shu24:'Rp417.640',sp:'Rp15.000',sw:'Rp38.724.500',swk:'Rp7.545.119',shr:'Rp0',tot:'Rp46.284.619',pinj:'Rp42.788.417'},
+      '65':{nama:'Drs. Waskam Ashari',dka:'Rp1.352.719',dkaJ:'Rp7.420',dkaS:'Rp1.345.299',shu24:'Rp168.938',sp:'Rp15.000',sw:'Rp38.724.500',swk:'Rp3.863.693',shr:'Rp4.500.000',tot:'Rp47.103.193',pinj:'Rp0'},
+      '66':{nama:'Suyamto, SPd.',dka:'Rp2.005.525',dkaJ:'Rp694.683',dkaS:'Rp1.310.842',shu24:'Rp332.479',sp:'Rp15.000',sw:'Rp38.724.500',swk:'Rp7.157.267',shr:'Rp0',tot:'Rp45.896.767',pinj:'Rp25.810.265'},
+      '91':{nama:"Tety Ma'rifatun, S.Sos",dka:'Rp2.333.463',dkaJ:'Rp1.059.871',dkaS:'Rp1.273.592',shu24:'Rp474.572',sp:'Rp15.000',sw:'Rp27.895.500',swk:'Rp14.562.033',shr:'Rp2.120.000',tot:'Rp44.592.533',pinj:'Rp0'},
+      '105':{nama:'Dra. Sri Mularsih',dka:'Rp2.965.269',dkaJ:'Rp1.582.844',dkaS:'Rp1.382.426',shu24:'Rp599.166',sp:'Rp15.000',sw:'Rp38.461.000',swk:'Rp9.927.129',shr:'Rp0',tot:'Rp48.403.129',pinj:'Rp102.500.000'},
+      '113':{nama:'Wahyu Budi Susapti, S.Pd, M.M',dka:'Rp2.552.125',dkaJ:'Rp4.253',dkaS:'Rp2.547.872',shu24:'Rp177.630',sp:'Rp15.000',sw:'Rp38.235.000',swk:'Rp2.959.120',shr:'Rp48.000.000',tot:'Rp89.209.120',pinj:'Rp6.000.000'},
+      '117':{nama:'Sukamto',dka:'Rp1.674.212',dkaJ:'Rp46.715',dkaS:'Rp1.627.497',shu24:'Rp233.972',sp:'Rp15.000',sw:'Rp38.135.000',swk:'Rp5.058.574',shr:'Rp13.775.301',tot:'Rp56.983.875',pinj:'Rp0'},
+      '144':{nama:'Dwi Agus Tri M.M., S.Pd.',dka:'Rp4.255.160',dkaJ:'Rp2.817.772',dkaS:'Rp1.437.388',shu24:'Rp556.759',sp:'Rp15.000',sw:'Rp37.190.000',swk:'Rp6.372.536',shr:'Rp6.750.000',tot:'Rp50.327.536',pinj:'Rp91.439.931'},
+      '147':{nama:'Justina Trirahaju L., S.Pd., M.Si',dka:'Rp2.547.943',dkaJ:'Rp1.239.326',dkaS:'Rp1.308.616',shu24:'Rp482.202',sp:'Rp15.000',sw:'Rp36.915.000',swk:'Rp4.388.831',shr:'Rp4.500.000',tot:'Rp45.818.831',pinj:'Rp60.964.057'},
+      '150':{nama:'Ely Setijawati, S.Pd',dka:'Rp1.162.846',dkaJ:'Rp0',dkaS:'Rp1.162.846',shu24:'Rp120.692',sp:'Rp15.000',sw:'Rp36.585.000',swk:'Rp1.414.942',shr:'Rp2.700.000',tot:'Rp40.714.942',pinj:'Rp0'},
+      '151':{nama:'Nur Romlah, S.Pd',dka:'Rp2.068.180',dkaJ:'Rp739.457',dkaS:'Rp1.328.724',shu24:'Rp437.123',sp:'Rp15.000',sw:'Rp36.585.000',swk:'Rp4.522.858',shr:'Rp5.400.000',tot:'Rp46.522.858',pinj:'Rp69.856.993'},
+      '154':{nama:'Agung Pamuji, S.Pd',dka:'Rp1.564.214',dkaJ:'Rp332.381',dkaS:'Rp1.231.833',shu24:'Rp198.412',sp:'Rp15.000',sw:'Rp36.385.000',swk:'Rp2.230.416',shr:'Rp4.500.000',tot:'Rp43.130.416',pinj:'Rp24.500.000'},
+      '155':{nama:'Puji Pertiwi S., S.Pd',dka:'Rp1.239.781',dkaJ:'Rp7.420',dkaS:'Rp1.232.361',shu24:'Rp148.693',sp:'Rp15.000',sw:'Rp36.385.000',swk:'Rp2.248.893',shr:'Rp4.500.000',tot:'Rp43.148.893',pinj:'Rp0'},
+      '157':{nama:'Deddy Suwito, S.Kom',dka:'Rp4.038.644',dkaJ:'Rp2.784.423',dkaS:'Rp1.254.221',shu24:'Rp607.625',sp:'Rp15.000',sw:'Rp36.145.000',swk:'Rp3.254.266',shr:'Rp4.500.000',tot:'Rp43.914.266',pinj:'Rp103.755.445'},
+      '160':{nama:'Cukat Budi Rahayu, S.Pd',dka:'Rp2.206.759',dkaJ:'Rp1.017.241',dkaS:'Rp1.189.519',shu24:'Rp549.101',sp:'Rp15.000',sw:'Rp35.445.000',swk:'Rp6.188.841',shr:'Rp0',tot:'Rp41.648.841',pinj:'Rp58.521.735'},
+      '161':{nama:'Nur Fajriyahti, S.Pd',dka:'Rp1.821.675',dkaJ:'Rp653.534',dkaS:'Rp1.168.141',shu24:'Rp242.905',sp:'Rp15.000',sw:'Rp34.845.000',swk:'Rp2.640.329',shr:'Rp3.400.000',tot:'Rp40.900.329',pinj:'Rp30.047.628'},
+      '163':{nama:'Hastuti, S.Pd',dka:'Rp1.655.970',dkaJ:'Rp605.627',dkaS:'Rp1.050.343',shu24:'Rp317.581',sp:'Rp15.000',sw:'Rp34.845.000',swk:'Rp1.452.955',shr:'Rp462.900',tot:'Rp36.775.855',pinj:'Rp18.451.182'},
+      '166':{nama:'Deni Priyanto, S.Kom',dka:'Rp1.083.246',dkaJ:'Rp89.739',dkaS:'Rp993.508',shu24:'Rp112.624',sp:'Rp15.000',sw:'Rp33.050.000',swk:'Rp1.720.865',shr:'Rp0',tot:'Rp34.785.865',pinj:'Rp2.501.520'},
+      '167':{nama:'Sepudin Zupri, S.Kom',dka:'Rp1.277.110',dkaJ:'Rp188.746',dkaS:'Rp1.088.364',shu24:'Rp234.191',sp:'Rp15.000',sw:'Rp33.800.000',swk:'Rp2.492.084',shr:'Rp1.800.000',tot:'Rp38.107.084',pinj:'Rp33.517.000'},
+      '168':{nama:'Sri Endah Swarastuti, S.Pd',dka:'Rp1.274.704',dkaJ:'Rp117.099',dkaS:'Rp1.157.605',shu24:'Rp646.625',sp:'Rp15.000',sw:'Rp33.900.000',swk:'Rp3.416.448',shr:'Rp3.200.000',tot:'Rp40.531.448',pinj:'Rp0'},
+      '170':{nama:'Drs. Fiva Widiarto',dka:'Rp1.162.925',dkaJ:'Rp52.660',dkaS:'Rp1.110.266',shu24:'Rp167.855',sp:'Rp15.000',sw:'Rp33.150.000',swk:'Rp3.008.949',shr:'Rp2.700.000',tot:'Rp38.873.949',pinj:'Rp0'},
+      '175':{nama:'Sudiyarti',dka:'Rp1.668.099',dkaJ:'Rp674.624',dkaS:'Rp993.475',shu24:'Rp475.771',sp:'Rp15.000',sw:'Rp33.000.000',swk:'Rp1.769.709',shr:'Rp0',tot:'Rp34.784.709',pinj:'Rp5.000.000'},
+      '177':{nama:'Seto Eko Purwanto',dka:'Rp1.983.290',dkaJ:'Rp929.695',dkaS:'Rp1.053.596',shu24:'Rp202.915',sp:'Rp15.000',sw:'Rp32.800.000',swk:'Rp1.824.752',shr:'Rp2.250.000',tot:'Rp36.889.752',pinj:'Rp36.064.337'},
+      '178':{nama:'Suratno',dka:'Rp1.224.349',dkaJ:'Rp0',dkaS:'Rp1.224.349',shu24:'Rp123.024',sp:'Rp15.000',sw:'Rp32.800.000',swk:'Rp1.053.367',shr:'Rp9.000.000',tot:'Rp42.868.367',pinj:'Rp10.000.000'},
+      '179':{nama:'Nelly Amaliyah',dka:'Rp1.148.642',dkaJ:'Rp0',dkaS:'Rp1.148.642',shu24:'Rp113.203',sp:'Rp15.000',sw:'Rp32.800.000',swk:'Rp1.102.628',shr:'Rp6.300.000',tot:'Rp40.217.628',pinj:'Rp0'},
+      '182':{nama:'Sugeng Pitoyo',dka:'Rp2.755.816',dkaJ:'Rp1.745.407',dkaS:'Rp1.010.409',shu24:'Rp473.641',sp:'Rp15.000',sw:'Rp32.100.000',swk:'Rp3.262.624',shr:'Rp0',tot:'Rp35.377.624',pinj:'Rp93.697.627'},
+      '184':{nama:'Mahzun',dka:'Rp2.472.930',dkaJ:'Rp1.444.481',dkaS:'Rp1.028.450',shu24:'Rp123.095',sp:'Rp15.000',sw:'Rp32.100.000',swk:'Rp2.094.298',shr:'Rp1.800.000',tot:'Rp36.009.298',pinj:'Rp63.319.825'},
+      '185':{nama:'Puji Pratiwi',dka:'Rp1.197.990',dkaJ:'Rp233.928',dkaS:'Rp964.062',shu24:'Rp92.824',sp:'Rp15.000',sw:'Rp30.800.000',swk:'Rp1.364.880',shr:'Rp1.575.000',tot:'Rp33.754.880',pinj:'Rp37.282.651'},
+      '186':{nama:'Kukuh Pribadi',dka:'Rp2.570.414',dkaJ:'Rp1.517.147',dkaS:'Rp1.053.268',shu24:'Rp425.130',sp:'Rp15.000',sw:'Rp30.800.000',swk:'Rp2.463.263',shr:'Rp3.600.000',tot:'Rp36.878.263',pinj:'Rp54.954.785'},
+      '187':{nama:'Suparman',dka:'Rp2.819.821',dkaJ:'Rp1.891.198',dkaS:'Rp928.623',shu24:'Rp489.974',sp:'Rp15.000',sw:'Rp29.325.000',swk:'Rp3.174.048',shr:'Rp0',tot:'Rp32.514.048',pinj:'Rp77.025.564'},
+      '193':{nama:'Deti Lestyorini',dka:'Rp838.160',dkaJ:'Rp6.900',dkaS:'Rp831.260',shu24:'Rp85.171',sp:'Rp15.000',sw:'Rp25.750.000',swk:'Rp640.071',shr:'Rp2.700.000',tot:'Rp29.105.071',pinj:'Rp0'},
+      '196':{nama:'Luki Agus Setiani',dka:'Rp1.654.251',dkaJ:'Rp879.873',dkaS:'Rp774.379',shu24:'Rp312.720',sp:'Rp15.000',sw:'Rp25.450.000',swk:'Rp1.648.462',shr:'Rp0',tot:'Rp27.113.462',pinj:'Rp33.709.226'},
+      '198':{nama:'Satyo Nugroho',dka:'Rp779.206',dkaJ:'Rp0',dkaS:'Rp779.206',shu24:'Rp125.982',sp:'Rp15.000',sw:'Rp24.850.000',swk:'Rp2.217.469',shr:'Rp200.000',tot:'Rp27.282.469',pinj:'Rp0'},
+      '201':{nama:'Otiah',dka:'Rp2.152.414',dkaJ:'Rp1.409.898',dkaS:'Rp742.515',shu24:'Rp132.839',sp:'Rp15.000',sw:'Rp23.950.000',swk:'Rp1.032.829',shr:'Rp1.000.000',tot:'Rp25.997.829',pinj:'Rp0'},
+      '203':{nama:'Ika Pujiastutiningsih',dka:'Rp2.167.657',dkaJ:'Rp1.390.128',dkaS:'Rp777.529',shu24:'Rp310.595',sp:'Rp15.000',sw:'Rp23.950.000',swk:'Rp1.458.761',shr:'Rp1.800.000',tot:'Rp27.223.761',pinj:'Rp88.491.160'},
+      '204':{nama:'Arif Nurokhman',dka:'Rp1.751.653',dkaJ:'Rp0',dkaS:'Rp1.751.653',shu24:'Rp153.766',sp:'Rp15.000',sw:'Rp23.800.000',swk:'Rp823.327',shr:'Rp36.692.623',tot:'Rp61.330.950',pinj:'Rp0'},
+      '205':{nama:'Selo Ardi Rekto',dka:'Rp810.365',dkaJ:'Rp106.100',dkaS:'Rp704.265',shu24:'Rp77.779',sp:'Rp15.000',sw:'Rp23.800.000',swk:'Rp843.567',shr:'Rp0',tot:'Rp24.658.567',pinj:'Rp2.823.453'},
+      '206':{nama:'Kasirun',dka:'Rp1.681.221',dkaJ:'Rp963.844',dkaS:'Rp717.377',shu24:'Rp281.158',sp:'Rp15.000',sw:'Rp23.800.000',swk:'Rp1.302.656',shr:'Rp0',tot:'Rp25.117.656',pinj:'Rp40.771.981'},
+      '207':{nama:'Lely Erawati',dka:'Rp1.989.785',dkaJ:'Rp1.290.987',dkaS:'Rp698.798',shu24:'Rp278.609',sp:'Rp15.000',sw:'Rp21.600.000',swk:'Rp1.052.148',shr:'Rp1.800.000',tot:'Rp24.467.148',pinj:'Rp47.484.188'},
+      '210':{nama:'Isria Rizqona Firdausy',dka:'Rp1.710.255',dkaJ:'Rp945.226',dkaS:'Rp765.029',shu24:'Rp88.366',sp:'Rp15.000',sw:'Rp20.800.000',swk:'Rp371.111',shr:'Rp5.600.000',tot:'Rp26.786.111',pinj:'Rp55.000.000'},
+      '211':{nama:'Devi Artati',dka:'Rp683.203',dkaJ:'Rp0',dkaS:'Rp683.203',shu24:'Rp66.147',sp:'Rp15.000',sw:'Rp20.800.000',swk:'Rp406.123',shr:'Rp2.700.000',tot:'Rp23.921.123',pinj:'Rp0'},
+      '214':{nama:'Joko Priyono',dka:'Rp1.576.460',dkaJ:'Rp950.788',dkaS:'Rp625.672',shu24:'Rp231.903',sp:'Rp15.000',sw:'Rp20.800.000',swk:'Rp1.091.783',shr:'Rp0',tot:'Rp21.906.783',pinj:'Rp41.696.506'},
+      '215':{nama:'Ritno Nurvanto',dka:'Rp1.496.934',dkaJ:'Rp866.343',dkaS:'Rp630.591',shu24:'Rp261.361',sp:'Rp15.000',sw:'Rp20.800.000',swk:'Rp1.264.015',shr:'Rp0',tot:'Rp22.079.015',pinj:'Rp37.340.083'},
+      '217':{nama:'Musliah',dka:'Rp972.941',dkaJ:'Rp335.072',dkaS:'Rp637.870',shu24:'Rp124.194',sp:'Rp15.000',sw:'Rp20.000.000',swk:'Rp518.848',shr:'Rp1.800.000',tot:'Rp22.333.848',pinj:'Rp0'},
+      '218':{nama:'Khanif Lukman Hakim',dka:'Rp586.397',dkaJ:'Rp31.031',dkaS:'Rp555.366',shu24:'Rp61.541',sp:'Rp15.000',sw:'Rp19.200.000',swk:'Rp230.126',shr:'Rp0',tot:'Rp19.445.126',pinj:'Rp0'},
+      '219':{nama:'Baiq Nur Aisyah',dka:'Rp2.108.855',dkaJ:'Rp1.378.391',dkaS:'Rp730.463',shu24:'Rp262.285',sp:'Rp15.000',sw:'Rp19.200.000',swk:'Rp960.851',shr:'Rp5.400.000',tot:'Rp25.575.851',pinj:'Rp68.469.414'},
+      '220':{nama:'Saefudin',dka:'Rp703.387',dkaJ:'Rp143.949',dkaS:'Rp559.438',shu24:'Rp62.738',sp:'Rp15.000',sw:'Rp19.200.000',swk:'Rp372.698',shr:'Rp0',tot:'Rp19.587.698',pinj:'Rp23.885.000'},
+      '221':{nama:'Khamsyatun',dka:'Rp904.721',dkaJ:'Rp268.629',dkaS:'Rp636.092',shu24:'Rp168.160',sp:'Rp15.000',sw:'Rp19.200.000',swk:'Rp356.610',shr:'Rp2.700.000',tot:'Rp22.271.610',pinj:'Rp1.824.915'},
+      '224':{nama:'Muhammad Idris',dka:'Rp937.973',dkaJ:'Rp333.031',dkaS:'Rp604.942',shu24:'Rp135.034',sp:'Rp15.000',sw:'Rp18.400.000',swk:'Rp515.943',shr:'Rp2.250.000',tot:'Rp21.180.943',pinj:'Rp13.000.000'},
+      '225':{nama:'Khristianto',dka:'Rp1.207.843',dkaJ:'Rp615.899',dkaS:'Rp591.944',shu24:'Rp194.532',sp:'Rp15.000',sw:'Rp18.200.000',swk:'Rp710.844',shr:'Rp1.800.000',tot:'Rp20.725.844',pinj:'Rp25.403.703'},
+      '226':{nama:'Susanto',dka:'Rp1.246.401',dkaJ:'Rp697.764',dkaS:'Rp548.638',shu24:'Rp188.338',sp:'Rp15.000',sw:'Rp17.600.000',swk:'Rp694.552',shr:'Rp900.000',tot:'Rp19.209.552',pinj:'Rp39.228.593'},
+      '227':{nama:'Aprilia Ayu Elfandari',dka:'Rp737.070',dkaJ:'Rp250.442',dkaS:'Rp486.628',shu24:'Rp58.774',sp:'Rp15.000',sw:'Rp16.800.000',swk:'Rp223.401',shr:'Rp0',tot:'Rp17.038.401',pinj:'Rp11.481.600'},
+      '228':{nama:'Soviatun Khasanah',dka:'Rp1.348.566',dkaJ:'Rp888.360',dkaS:'Rp460.206',shu24:'Rp298.105',sp:'Rp15.000',sw:'Rp14.400.000',swk:'Rp483.286',shr:'Rp1.215.000',tot:'Rp16.113.286',pinj:'Rp26.365.631'},
+      '229':{nama:'Juwani, S.Pd, M.Pd',dka:'Rp777.631',dkaJ:'Rp222.162',dkaS:'Rp555.469',shu24:'Rp69.066',sp:'Rp15.000',sw:'Rp14.400.000',swk:'Rp533.751',shr:'Rp4.500.000',tot:'Rp19.448.751',pinj:'Rp6.436.911'},
+      '230':{nama:'Sandi Purniawan',dka:'Rp532.376',dkaJ:'Rp112.878',dkaS:'Rp419.499',shu24:'Rp68.239',sp:'Rp15.000',sw:'Rp14.400.000',swk:'Rp272.994',shr:'Rp0',tot:'Rp14.687.994',pinj:'Rp8.593.576'},
+      '231':{nama:'Fandi Isnu Wahyono',dka:'Rp775.170',dkaJ:'Rp425.169',dkaS:'Rp350.001',shu24:'Rp92.730',sp:'Rp15.000',sw:'Rp12.000.000',swk:'Rp239.652',shr:'Rp0',tot:'Rp12.254.652',pinj:'Rp15.681.074'},
+      '232':{nama:'Menik Yuni Hartini',dka:'Rp828.982',dkaJ:'Rp421.425',dkaS:'Rp407.557',shu24:'Rp161.562',sp:'Rp15.000',sw:'Rp12.000.000',swk:'Rp360.879',shr:'Rp1.894.000',tot:'Rp14.269.879',pinj:'Rp15.115.202'},
+      '233':{nama:'Rasikun',dka:'Rp1.132.261',dkaJ:'Rp774.022',dkaS:'Rp358.239',shu24:'Rp203.670',sp:'Rp15.000',sw:'Rp12.000.000',swk:'Rp528.091',shr:'Rp0',tot:'Rp12.543.091',pinj:'Rp35.368.132'},
+      '234':{nama:'Firmanika Rozaqi',dka:'Rp624.990',dkaJ:'Rp199.533',dkaS:'Rp425.457',shu24:'Rp70.487',sp:'Rp15.000',sw:'Rp12.000.000',swk:'Rp181.611',shr:'Rp2.700.000',tot:'Rp14.896.611',pinj:'Rp15.000.000'},
+      '235':{nama:'Devi Dwi Wahyuni',dka:'Rp706.428',dkaJ:'Rp79.768',dkaS:'Rp626.660',shu24:'Rp50.116',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp126.365',shr:'Rp12.200.000',tot:'Rp21.941.365',pinj:'Rp0'},
+      '236':{nama:'Maryono, S.Pd, M.Si',dka:'Rp1.074.916',dkaJ:'Rp659.923',dkaS:'Rp414.994',shu24:'Rp168.081',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp415.251',shr:'Rp4.500.000',tot:'Rp14.530.251',pinj:'Rp0'},
+      '237':{nama:'Vektor Realita Aditopo',dka:'Rp654.557',dkaJ:'Rp357.062',dkaS:'Rp297.494',shu24:'Rp65.462',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp101.218',shr:'Rp700.000',tot:'Rp10.416.218',pinj:'Rp20.571.999'},
+      '238':{nama:'Nova Ristya W.P.',dka:'Rp353.305',dkaJ:'Rp0',dkaS:'Rp353.305',shu24:'Rp30.143',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp55.344',shr:'Rp2.700.000',tot:'Rp12.370.344',pinj:'Rp0'},
+      '239':{nama:'Sulistiono',dka:'Rp275.898',dkaJ:'Rp0',dkaS:'Rp275.898',shu24:'Rp22.630',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp45.069',shr:'Rp0',tot:'Rp9.660.069',pinj:'Rp0'},
+      '240':{nama:'Danu Dwi Jatmiko',dka:'Rp448.503',dkaJ:'Rp132.079',dkaS:'Rp316.424',shu24:'Rp93.730',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp114.029',shr:'Rp1.350.000',tot:'Rp11.079.029',pinj:'Rp18.529.800'},
+      '241':{nama:'Irnawati',dka:'Rp928.260',dkaJ:'Rp623.865',dkaS:'Rp304.396',shu24:'Rp97.521',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp242.864',shr:'Rp800.000',tot:'Rp10.657.864',pinj:'Rp23.921.316'},
+      '242':{nama:'Elis Sugiarti',dka:'Rp310.501',dkaJ:'Rp7.952',dkaS:'Rp302.548',shu24:'Rp39.459',sp:'Rp15.000',sw:'Rp9.600.000',swk:'Rp78.177',shr:'Rp900.000',tot:'Rp10.593.177',pinj:'Rp0'},
+      '243':{nama:'Benigna Wiwit Rahayu',dka:'Rp142.402',dkaJ:'Rp0',dkaS:'Rp142.402',shu24:'Rp52.212',sp:'Rp15.000',sw:'Rp4.800.000',swk:'Rp170.954',shr:'Rp0',tot:'Rp4.985.954',pinj:'Rp15.701.804'},
+      '244':{nama:'Restu Afri Widhi',dka:'Rp321.350',dkaJ:'Rp0',dkaS:'Rp321.350',shu24:'Rp23.850',sp:'Rp15.000',sw:'Rp7.200.000',swk:'Rp36.478',shr:'Rp4.000.000',tot:'Rp11.251.478',pinj:'Rp0'},
+      '245':{nama:'Nining Setiyani',dka:'Rp342.241',dkaJ:'Rp39.928',dkaS:'Rp302.313',shu24:'Rp61.121',sp:'Rp15.000',sw:'Rp7.200.000',swk:'Rp69.950',shr:'Rp3.300.000',tot:'Rp10.584.950',pinj:'Rp0'},
+      '246':{nama:'Kristin Muktiana',dka:'Rp301.042',dkaJ:'Rp0',dkaS:'Rp301.042',shu24:'Rp35.322',sp:'Rp15.000',sw:'Rp7.200.000',swk:'Rp45.441',shr:'Rp3.280.000',tot:'Rp10.540.441',pinj:'Rp0'},
+      '247':{nama:'Nur Laeli',dka:'Rp725.356',dkaJ:'Rp487.673',dkaS:'Rp237.683',shu24:'Rp108.536',sp:'Rp15.000',sw:'Rp7.200.000',swk:'Rp207.053',shr:'Rp900.000',tot:'Rp8.322.053',pinj:'Rp1.849.611'},
+      '248':{nama:'Panji Septiono',dka:'Rp474.131',dkaJ:'Rp240.581',dkaS:'Rp233.551',shu24:'Rp52.814',sp:'Rp15.000',sw:'Rp7.200.000',swk:'Rp62.348',shr:'Rp900.000',tot:'Rp8.177.348',pinj:'Rp13.625.973'},
+      '249':{nama:'Yekti Apriyono',dka:'Rp163.538',dkaJ:'Rp0',dkaS:'Rp163.538',shu24:'Rp10.991',sp:'Rp15.000',sw:'Rp4.800.000',swk:'Rp10.991',shr:'Rp900.000',tot:'Rp5.725.991',pinj:'Rp0'},
+      '250':{nama:'Novita Adhimurti',dka:'Rp163.529',dkaJ:'Rp0',dkaS:'Rp163.529',shu24:'Rp10.678',sp:'Rp15.000',sw:'Rp4.800.000',swk:'Rp10.678',shr:'Rp900.000',tot:'Rp5.725.678',pinj:'Rp0'},
+      '251':{nama:'Linda Nur Halimah',dka:'Rp349.895',dkaJ:'Rp211.790',dkaS:'Rp138.105',shu24:'Rp21.189',sp:'Rp15.000',sw:'Rp4.800.000',swk:'Rp20.507',shr:'Rp0',tot:'Rp4.835.507',pinj:'Rp10.535.758'},
+      '252':{nama:'Dewi Setyowati',dka:'Rp216.347',dkaJ:'Rp27.060',dkaS:'Rp189.287',shu24:'Rp12.554',sp:'Rp15.000',sw:'Rp4.800.000',swk:'Rp12.554',shr:'Rp1.800.000',tot:'Rp6.627.554',pinj:'Rp6.457.832'},
+      '253':{nama:'Isnaeni Yuliarto',dka:'Rp388.642',dkaJ:'Rp266.193',dkaS:'Rp122.449',shu24:'Rp75.845',sp:'Rp15.000',sw:'Rp4.200.000',swk:'Rp72.336',shr:'Rp0',tot:'Rp4.287.336',pinj:'Rp14.295.803'},
+      '254':{nama:'Sandra Aprianto',dka:'Rp645.729',dkaJ:'Rp507.791',dkaS:'Rp137.938',shu24:'Rp15.031',sp:'Rp15.000',sw:'Rp4.800.000',swk:'Rp14.657',shr:'Rp0',tot:'Rp4.829.657',pinj:'Rp27.218.904'},
+      '255':{nama:'Deka Restu Prabayu',dka:'Rp68.974',dkaJ:'Rp0',dkaS:'Rp68.974',shu24:'-',sp:'Rp15.000',sw:'Rp2.400.000',swk:'Rp0',shr:'Rp0',tot:'Rp2.415.000',pinj:'Rp0'},
+      '256':{nama:'Rita Wijiarti',dka:'Rp68.974',dkaJ:'Rp0',dkaS:'Rp68.974',shu24:'-',sp:'Rp15.000',sw:'Rp2.400.000',swk:'Rp0',shr:'Rp0',tot:'Rp2.415.000',pinj:'Rp0'},
+      '257':{nama:'Dista Puspitasari',dka:'Rp197.497',dkaJ:'Rp0',dkaS:'Rp197.497',shu24:'-',sp:'Rp15.000',sw:'Rp2.400.000',swk:'Rp0',shr:'Rp4.500.000',tot:'Rp6.915.000',pinj:'Rp0'},
+      '258':{nama:'Miftah Iskandar',dka:'Rp28.989',dkaJ:'Rp0',dkaS:'Rp28.989',shu24:'-',sp:'Rp15.000',sw:'Rp1.000.000',swk:'Rp0',shr:'Rp0',tot:'Rp1.015.000',pinj:'Rp3.000.000'}
+    };
+
+    // Data Galeri Foto Kilas Balik
+    const galleryPhotos = [
+      { src: 'DSC09857.jpg', title: 'Registrasi Anggota', cap: 'Anggota mengisi daftar hadir & mengambil berkas RAT', grad: 'linear-gradient(135deg,#005267,#00a3b8)' },
+      { src: 'DSC09858.jpg', title: 'Meja Panitia', cap: 'Suasana registrasi di depan banner RAT 2025', grad: 'linear-gradient(135deg,#0b6e4f,#38a37f)' },
+      { src: 'DSC09859.jpg', title: 'Silaturahmi', cap: 'Ramah tamah anggota sebelum acara dimulai', grad: 'linear-gradient(135deg,#b86e00,#f0b63c)' },
+      { src: 'DSC09861.jpg', title: 'Ruang Sidang', cap: 'Persiapan panggung utama Wisma Asri', grad: 'linear-gradient(135deg,#1d3557,#457b9d)' },
+      { src: 'DSC09863.jpg', title: 'Makan Bersama', cap: 'Anggota berbincang santai di meja bundar', grad: 'linear-gradient(135deg,#007f99,#ffc629)' }
+    ];
+
+    // Render Gallery Cards with fallback
+    const albumContainer = $('albumContainer');
+    galleryPhotos.forEach((p, idx) => {
+      const fig = document.createElement('figure');
+      fig.className = 'album-card';
+      fig.innerHTML = `
+        <div class="album-thumb-wrap" style="background:${p.grad}">
+          <div class="album-fallback" id="fb-${idx}" style="display:none;">
+            <span style="font-size:1.8rem;">📸</span>
+            <strong class="text-sm mt-1">${p.title}</strong>
+            <span class="text-xs opacity-80">${p.src}</span>
+          </div>
+          <img src="${p.src}" alt="${p.title}" onerror="this.style.display='none'; document.getElementById('fb-${idx}').style.display='flex';">
+        </div>
+        <figcaption class="album-caption">${p.cap}</figcaption>
+      `;
+      fig.addEventListener('click', () => openLightbox(idx));
+      albumContainer.appendChild(fig);
+    });
+
+    // Lightbox logic
+    let currentPhotoIdx = 0;
+    function renderLightbox() {
+      const p = galleryPhotos[currentPhotoIdx];
+      $('lbCaption').textContent = `${p.title} — ${p.cap}`;
+      $('lbMedia').style.background = p.grad;
+      $('lbMedia').innerHTML = `
+        <div class="album-fallback" id="lb-fb" style="display:none;">
+          <span style="font-size:2.4rem;">📸</span>
+          <strong class="text-base mt-2">${p.title}</strong>
+          <span class="text-xs opacity-80 mt-1">${p.src}</span>
+        </div>
+        <img src="${p.src}" alt="${p.title}" onerror="this.style.display='none'; document.getElementById('lb-fb').style.display='flex';">
+      `;
+    }
+    function openLightbox(idx) {
+      currentPhotoIdx = idx;
+      renderLightbox();
+      $('lightbox').hidden = false;
+    }
+    $('lbClose').addEventListener('click', () => { $('lightbox').hidden = true; });
+    $('lbPrev').addEventListener('click', () => {
+      currentPhotoIdx = (currentPhotoIdx - 1 + galleryPhotos.length) % galleryPhotos.length;
+      renderLightbox();
+    });
+    $('lbNext').addEventListener('click', () => {
+      currentPhotoIdx = (currentPhotoIdx + 1) % galleryPhotos.length;
+      renderLightbox();
+    });
+
+    // Open Member Book
+    function openMemberBook(nak) {
+      const d = anggotaDemo[nak];
+      if (!d) return false;
+
+      $('dispNama').textContent = d.nama;
+      $('dispNak').textContent = nak;
+      $('dispDkaTotal').textContent = d.dka;
+      $('dispDkaJasa').textContent = d.dkaJ;
+      $('dispDkaSimpan').textContent = d.dkaS;
+      $('dispShu24').textContent = d.shu24;
+      $('dispSp').textContent = d.sp;
+      $('dispSw').textContent = d.sw;
+      $('dispSwk').textContent = d.swk;
+      $('dispShr').textContent = d.shr;
+      $('dispTotalSimp').textContent = d.tot;
+      $('dispPinj').textContent = d.pinj;
+
+      $('btnHadir').textContent = 'Konfirmasi Hadir';
+      $('btnKirim').textContent = 'Kirim Usul';
+      $('errMsg').textContent = '';
+
+      $('loginScreen').hidden = true;
+      $('contentScreen').hidden = false;
+      $('bottomNav').hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return true;
+    }
+
+    // Event Listeners
+    $('btnBuka').addEventListener('click', () => {
+      const nak = $('inputNak').value.trim();
+      const pin = $('inputPin').value.trim();
+      if (anggotaDemo[nak] && pin === '123456') {
+        openMemberBook(nak);
+        showToast(`Selamat datang, ${anggotaDemo[nak].nama}`);
+      } else {
+        $('errMsg').textContent = 'NAK atau PIN salah. Masukkan NAK anggota yang valid (contoh: 105) dan PIN 123456.';
+      }
+    });
+
+    $('btnDemo').addEventListener('click', () => {
+      $('inputNak').value = '105';
+      $('inputPin').value = '123456';
+      openMemberBook('105');
+      showToast('Masuk sebagai Demo: Dra. Sri Mularsih (NAK 105)');
+    });
+
+    $('btnKeluar').addEventListener('click', () => {
+      $('contentScreen').hidden = true;
+      $('bottomNav').hidden = true;
+      $('loginScreen').hidden = false;
+      $('inputPin').value = '';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    $('btnPrint').addEventListener('click', () => {
+      window.print();
+    });
+
+    $('btnHadir').addEventListener('click', (e) => {
+      e.target.textContent = 'Hadir Tercatat ✓';
+      showToast('Kehadiran Anda berhasil dikonfirmasi.');
+    });
+
+    $('btnKirim').addEventListener('click', (e) => {
+      const choice = document.querySelector('input[name="tanggapan"]:checked').value;
+      const val = $('inputUsul').value.trim();
+      $('inputUsul').value = '';
+      e.target.textContent = 'Usul Terkirim ✓';
+      showToast(`Tanggapan "${choice}"${val ? ' beserta catatan' : ''} berhasil dicatat (demo).`);
+    });
+
+    // Countdown Status
+    const ratDate = new Date('2026-01-24T08:00:00+07:00');
+    const diffDays = Math.ceil((ratDate - Date.now()) / 86400000);
+    $('countdownText').textContent = diffDays > 0
+      ? `${diffDays} hari lagi menuju acara`
+      : 'Acara telah dilaksanakan';
+  </script>
+</body>
+</html>
