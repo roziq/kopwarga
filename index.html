@@ -3,304 +3,308 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Buku RAT Digital 2025 — KPRI "WARGA" SMEA Negeri Purbalingga</title>
+<title>Buku RAT Digital 2025 — KPRI "WARGA"</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f0f6f8;--card:#ffffff;--ink:#0b2b33;--mut:#52707a;
+  --bg:#f2f6f8;--card:#ffffff;--ink:#0b2b33;--mut:#5c7680;
   --main:#005267;--main-light:#007f99;--on:#ffffff;
-  --gold:#c27803;--gold-bg:#fef3c7;--accent:#ffc629;
-  --border-soft:rgba(0,82,103,0.12);
-  --shadow:0 8px 24px rgba(0,48,60,0.08);
-  --radius:16px;
+  --gold:#b86e00;--gold-bg:#fef3c7;--accent:#ffc629;
+  --border:rgba(0,82,103,0.12);
+  --shadow:0 6px 20px rgba(0,48,60,0.07);
+  --r:16px;
 }
 @media(prefers-color-scheme:dark){
   :root:not([data-theme=light]){
     --bg:#0b1715;--card:#132421;--ink:#e9f2f0;--mut:#92aea8;
     --main:#4fbfa6;--main-light:#2d8f79;--on:#051e18;
     --gold:#f5c142;--gold-bg:rgba(245,193,66,0.14);--accent:#f5c142;
-    --border-soft:rgba(255,255,255,0.09);
-    --shadow:0 8px 24px rgba(0,0,0,0.35);
+    --border:rgba(255,255,255,0.09);
+    --shadow:0 6px 20px rgba(0,0,0,0.35);
     color-scheme:dark;
   }
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{
   margin:0;background:var(--bg);color:var(--ink);
-  font:15px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;
-  padding-bottom:84px;
+  font:15px/1.55 'Plus Jakarta Sans',system-ui,sans-serif;
+  padding-bottom:88px;
 }
-main{max-width:520px;margin:auto;padding:16px 14px}
-h1,h2,.big{font-family:'Playfair Display',Georgia,serif;line-height:1.25}
-h1{font-size:1.85rem;margin:.25em 0}
-h2{
-  font-size:1.25rem;margin:0 0 14px;color:var(--main);
-  display:flex;align-items:center;gap:8px;
-}
-section{
-  background:var(--card);border-radius:var(--radius);
-  padding:20px;margin:14px 0;box-shadow:var(--shadow);
-  border:1px solid var(--border-soft);
-  animation:fadeUp .45s ease both;
-}
-@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.app{max-width:480px;margin:auto;padding:12px 14px}
+h1,h2,.big{font-family:'Playfair Display',Georgia,serif;line-height:1.2}
 
-/* Cover */
-.cover{
+/* Login */
+.login-cover{
   background:linear-gradient(145deg,#004254,#006c82 65%,#008aa6);
-  color:#fff;text-align:center;margin-top:8px;
-  border:none;border-bottom:6px solid var(--accent);
+  color:#fff;text-align:center;border-radius:20px;padding:30px 20px;
+  margin-top:24px;border-bottom:6px solid var(--accent);box-shadow:var(--shadow);
+}
+.login-cover h1{color:#ffd866;font-size:1.75rem;margin:.3em 0}
+.badge{
+  display:inline-block;background:rgba(255,255,255,0.16);
+  padding:4px 12px;border-radius:99px;font-size:.76rem;font-weight:600;
+}
+
+/* App Header (Mobile Banking style) */
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:10px 4px 14px;
+}
+.topbar-user small{display:block;color:var(--mut);font-size:.78rem}
+.topbar-user b{font-size:1rem;display:block;line-height:1.25}
+.topbar-actions{display:flex;gap:6px}
+.icon-btn{
+  width:auto;margin:0;padding:7px 10px;border-radius:10px;
+  background:var(--card);color:var(--main);border:1px solid var(--border);
+  font-size:.78rem;font-weight:700;cursor:pointer;
+}
+
+/* Hero Card */
+.hero{
+  background:linear-gradient(135deg,#004254,#00738a);
+  color:#fff;border-radius:18px;padding:20px;margin-bottom:14px;
+  box-shadow:0 10px 24px rgba(0,66,84,0.22);
   position:relative;overflow:hidden;
 }
-.cover::after{
-  content:"";position:absolute;top:-40px;right:-40px;width:130px;height:130px;
-  border-radius:50%;background:rgba(255,255,255,0.07);pointer-events:none;
+.hero::after{
+  content:"";position:absolute;top:-30px;right:-30px;width:110px;height:110px;
+  border-radius:50%;background:rgba(255,255,255,0.08);
 }
-.cover p{margin:4px 0;opacity:.92;font-size:.92rem}
-.cover h1{color:#ffd866;font-size:1.8rem}
-.cover .badge{
-  display:inline-block;background:rgba(255,255,255,0.16);
-  padding:4px 12px;border-radius:99px;font-size:.78rem;
-  font-weight:600;letter-spacing:.3px;margin-bottom:8px;
-}
-.cover .actions{display:flex;gap:8px;margin-top:14px}
-.cover button{
-  background:var(--accent);color:#06303b;font-weight:700;border:none;
-}
-.cover button.ghost{
-  background:rgba(255,255,255,0.16);color:#fff;
-  border:1px solid rgba(255,255,255,0.3);
-}
+.hero small{color:rgba(255,255,255,0.82);font-size:.8rem}
+.hero .amount{font-family:'Playfair Display',serif;font-size:2rem;color:#ffd866;margin:4px 0 12px;font-weight:700}
+.hero-row{display:flex;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.18);font-size:.84rem}
+.hero-row span{color:rgba(255,255,255,0.75);display:block;font-size:.74rem}
 
-/* Form Elements */
-label{display:block;font-size:.86rem;font-weight:600;margin-top:10px;color:var(--mut)}
+/* Quick Menu Grid */
+.quick-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px;
+}
+.quick-item{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:12px 4px;text-align:center;cursor:pointer;box-shadow:var(--shadow);
+  font-size:.74rem;font-weight:600;color:var(--ink);
+}
+.quick-item .qi{font-size:1.35rem;display:block;margin-bottom:4px}
+
+/* Cards */
+.card{
+  background:var(--card);border-radius:var(--r);padding:18px;
+  margin-bottom:14px;border:1px solid var(--border);box-shadow:var(--shadow);
+}
+.card h2{font-size:1.15rem;margin:0 0 12px;color:var(--main);display:flex;align-items:center;gap:6px}
+.tab-pane{display:none;animation:fade .25s ease}
+.tab-pane.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* Forms */
+label{display:block;font-size:.84rem;font-weight:600;margin-top:10px;color:var(--mut)}
 input,textarea,button{
   font:inherit;width:100%;padding:12px 14px;margin:5px 0;
-  border-radius:10px;border:1.5px solid var(--border-soft);
-  background:var(--card);color:var(--ink);transition:.2s;
+  border-radius:10px;border:1.5px solid var(--border);
+  background:var(--card);color:var(--ink);
 }
-input:focus,textarea:focus{outline:none;border-color:var(--main)}
 button{
   background:var(--main);color:var(--on);border:0;
   font-weight:700;cursor:pointer;margin-top:10px;
 }
-button:hover{filter:brightness(1.06)}
-button.outline{
-  background:transparent;color:var(--main);
-  border:1.5px solid var(--main);
-}
-.demo-btn{
-  background:var(--gold-bg);color:var(--gold);
-  border:1px dashed var(--gold);margin-top:6px;font-size:.86rem;
-}
+.demo-btn{background:var(--gold-bg);color:var(--gold);border:1px dashed var(--gold);font-size:.85rem}
+.gold-btn{background:var(--accent);color:#06303b}
 
-/* Tables & Numbers */
-table{width:100%;border-collapse:collapse;font-size:.92rem}
-td{padding:8px 0;border-bottom:1px solid var(--border-soft)}
+/* Tables */
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td{padding:8px 0;border-bottom:1px solid var(--border)}
 tr:last-child td{border-bottom:none}
-td+td{text-align:right;font-variant-numeric:tabular-nums;padding-left:8px;font-weight:600}
-.big{font-size:2.15rem;color:var(--gold);margin:4px 0 12px;font-weight:700}
-small{color:var(--mut);font-size:.82rem}
+td+td{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;padding-left:8px}
+.big{font-size:1.95rem;color:var(--gold);margin:2px 0 10px;font-weight:700}
+small{color:var(--mut);font-size:.8rem}
 
-/* Bar Chart */
+/* Chart */
 .chart-row{margin:12px 0}
-.chart-head{display:flex;justify-content:space-between;font-size:.84rem;font-weight:600;margin-bottom:4px}
-.bars{display:grid;gap:4px}
-.bar-wrap{display:flex;align-items:center;gap:8px;font-size:.76rem;color:var(--mut)}
-.bar{height:10px;border-radius:99px;background:var(--border-soft);flex:1;overflow:hidden}
+.chart-head{display:flex;justify-content:space-between;font-size:.82rem;font-weight:600;margin-bottom:4px}
+.bar-wrap{display:flex;align-items:center;gap:8px;font-size:.74rem;color:var(--mut);margin:3px 0}
+.bar{height:9px;border-radius:99px;background:var(--border);flex:1;overflow:hidden}
 .bar i{display:block;height:100%;border-radius:99px}
-.bar.y24 i{background:var(--mut);opacity:.55}
+.bar.y24 i{background:var(--mut);opacity:.5}
 .bar.y25 i{background:linear-gradient(90deg,var(--main),var(--main-light))}
 
-/* Gallery */
-.album{
-  display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;
-  padding-bottom:8px;scrollbar-width:thin;
+/* Gallery Grid */
+.gal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gal-grid figure{margin:0;cursor:pointer}
+.gal-grid img{
+  width:100%;height:125px;object-fit:cover;border-radius:10px;
+  display:block;background:var(--border);
 }
-figure{margin:0;flex:0 0 78%;scroll-snap-align:start;cursor:pointer}
-figure img{
-  width:100%;height:175px;object-fit:cover;border-radius:12px;
-  display:block;background:var(--border-soft);
-}
-figure figcaption{font-size:.8rem;color:var(--mut);margin-top:6px;line-height:1.35}
+.gal-grid figcaption{font-size:.74rem;color:var(--mut);margin-top:4px;line-height:1.3}
 
 /* Lightbox */
 #lightbox{
   position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:100;
   display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;
 }
-#lightbox[hidden]{display:none}
 #lightbox img{max-width:100%;max-height:72vh;border-radius:10px;object-fit:contain}
-#lbCap{color:#fff;margin-top:12px;text-align:center;font-size:.9rem}
-.lb-nav{display:flex;gap:12px;margin-top:14px;width:auto}
-.lb-nav button{width:auto;padding:8px 18px;margin:0;background:rgba(255,255,255,0.18);color:#fff}
+#lbCap{color:#fff;margin-top:10px;text-align:center;font-size:.88rem}
+.lb-nav{display:flex;gap:10px;margin-top:14px}
+.lb-nav button{width:auto;padding:8px 18px;margin:0;background:rgba(255,255,255,0.2);color:#fff}
 
 /* Accordion */
-details{border-bottom:1px solid var(--border-soft);padding:10px 0}
+details{border-bottom:1px solid var(--border);padding:10px 0}
 details:last-child{border-bottom:none}
-summary{cursor:pointer;font-weight:700;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;align-items:center}
-summary::after{content:"+";font-size:1.2rem;color:var(--main);font-weight:700}
+summary{cursor:pointer;font-weight:700;font-size:.92rem;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--main);font-size:1.15rem}
 details[open] summary::after{content:"−"}
-details p,details table{margin-top:8px;font-size:.88rem}
+details p,details table{margin-top:8px;font-size:.86rem}
 
-/* Questionnaire Pills */
-.radio-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+/* Questionnaire */
+.radio-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
 .radio-pills input{display:none}
 .radio-pills label{
   display:flex;align-items:center;justify-content:center;text-align:center;
-  padding:9px 6px;margin:0;border-radius:10px;border:1.5px solid var(--border-soft);
-  font-size:.78rem;font-weight:600;cursor:pointer;color:var(--ink);
+  padding:8px 4px;margin:0;border-radius:10px;border:1.5px solid var(--border);
+  font-size:.76rem;font-weight:600;cursor:pointer;color:var(--ink);
 }
-.radio-pills input:checked+label{
-  background:var(--main);color:var(--on);border-color:var(--main);
-}
+.radio-pills input:checked+label{background:var(--main);color:var(--on);border-color:var(--main)}
 
-/* Sticky Bottom Navigation */
-.bottom-nav{
-  position:fixed;bottom:10px;left:50%;transform:translateX(-50%);
-  width:calc(100% - 20px);max-width:492px;
-  background:var(--card);border:1px solid var(--border-soft);
-  border-radius:16px;padding:6px 4px;
-  display:flex;justify-content:space-around;align-items:center;
-  box-shadow:0 10px 28px rgba(0,0,0,0.16);z-index:40;
+/* Bottom Tab Bar */
+.tabbar{
+  position:fixed;bottom:0;left:0;right:0;background:var(--card);
+  border-top:1px solid var(--border);box-shadow:0 -4px 18px rgba(0,0,0,0.06);
+  display:flex;justify-content:center;z-index:50;
+  padding:6px 4px calc(6px + env(safe-area-inset-bottom,0));
 }
-.bottom-nav[hidden]{display:none}
-.nav-item{
+.tabbar-inner{width:100%;max-width:480px;display:flex;justify-content:space-around}
+.tab-btn{
+  background:transparent;color:var(--mut);border:0;margin:0;padding:4px 6px;
   display:flex;flex-direction:column;align-items:center;gap:2px;
-  font-size:.68rem;font-weight:600;color:var(--mut);
-  text-decoration:none;padding:4px 8px;border-radius:10px;
+  font-size:.68rem;font-weight:600;cursor:pointer;width:auto;border-radius:10px;
 }
-.nav-item:hover,.nav-item.active{color:var(--main);background:rgba(0,82,103,0.08)}
-.nav-item span.icon{font-size:1.15rem;line-height:1}
+.tab-btn .ti{font-size:1.2rem;line-height:1}
+.tab-btn.active{color:var(--main)}
 
 [hidden]{display:none!important}
 @media print{
-  .bottom-nav,.actions,#kuesioner,#album,button{display:none!important}
-  body{padding-bottom:0;background:#fff}
-  section{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+  .tabbar,.topbar-actions,.quick-grid,#lightbox,button{display:none!important}
+  .tab-pane{display:block!important}
+  body{background:#fff;padding:0}
+  .card,.hero{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
 }
 </style>
 </head>
 <body>
-<main>
+<div class="app">
 
 <!-- LOGIN -->
 <div id="login">
-  <section class="cover">
+  <div class="login-cover">
     <span class="badge">Rapat Anggota Tahunan</span>
     <h1>KPRI "WARGA"<br>SMEA Negeri Purbalingga</h1>
-    <p>Tutup Tahun Buku 2025</p>
-  </section>
-  <section>
+    <p style="margin:0;opacity:.9">Tutup Tahun Buku 2025</p>
+  </div>
+  <div class="card" style="margin-top:14px">
     <h2>🔐 Buka Buku Anda</h2>
     <label for="no">Nomor Anggota (NAK)</label>
     <input id="no" inputmode="numeric" placeholder="Contoh: 105">
     <label for="pin">PIN (6 angka)</label>
     <input id="pin" type="password" inputmode="numeric" placeholder="123456">
-    <button id="buka">Buka Buku</button>
-    <button type="button" class="demo-btn" id="demoBtn">✨ Masuk Cepat sebagai Demo (NAK 105)</button>
-    <p id="err" role="alert" style="color:#c0392b;font-size:.86rem;margin:6px 0 0"></p>
+    <button id="buka">Masuk</button>
+    <button type="button" class="demo-btn" id="demoBtn">✨ Masuk Demo (NAK 105)</button>
+    <p id="err" role="alert" style="color:#c0392b;font-size:.84rem;margin:6px 0 0"></p>
     <small>Gunakan NAK masing-masing dan PIN default <b>123456</b>.</small>
-  </section>
+  </div>
 </div>
 
-<!-- ISI BUKU -->
+<!-- MAIN APP -->
 <div id="isi" hidden>
-  <section class="cover" id="beranda">
-    <span class="badge">Kepada Yth.</span>
-    <h1 id="nama">Dra. Sri Mularsih</h1>
-    <p>Anggota Nomor <b id="nak">105</b></p>
-    <p style="margin-top:10px">
-      <b>Sabtu, 24 Januari 2026, 08.00 WIB – selesai</b><br>
-      Wisma Asri (Tien Cathering)<br>Jl. Ketuhu No. 48 Purbalingga
-    </p>
-    <p id="hitung" style="margin-top:6px;font-weight:600;color:#ffd866"></p>
-    <div class="actions">
-      <button type="button" id="hadir">Konfirmasi Hadir</button>
-      <button type="button" class="ghost" id="cetak">Cetak PDF</button>
-      <button type="button" class="ghost" id="keluar">Keluar</button>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="topbar-user">
+      <small>Anggota NAK <span id="nak">105</span></small>
+      <b id="nama">Dra. Sri Mularsih</b>
     </div>
-  </section>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="cetak" title="Cetak PDF">🖨 PDF</button>
+      <button type="button" class="icon-btn" id="keluar">Keluar</button>
+    </div>
+  </div>
 
-  <section id="keuangan">
-    <h2>💰 DKA 2025 Anda</h2>
-    <p class="big" id="dkaTotal">Rp2.965.269</p>
-    <table>
-      <tr><td>DKA Jasa (40%)</td><td id="dkaJasa">Rp1.582.844</td></tr>
-      <tr><td>DKA Simpanan (60%)</td><td id="dkaSimpan">Rp1.382.426</td></tr>
-    </table>
-    <p style="margin:12px 0 0"><small>Referensi Pembagian SHU Tahun 2024: <b id="shu2024">Rp599.166</b></small></p>
-  </section>
+  <!-- TAB 1: BERANDA -->
+  <div class="tab-pane active" id="tab-beranda">
+    <div class="hero">
+      <small>Total Simpanan Anda (per 31 Des 2025)</small>
+      <div class="amount" id="heroSimp">Rp48.403.129</div>
+      <div class="hero-row">
+        <div><span>DKA 2025</span><b id="heroDka">Rp2.965.269</b></div>
+        <div style="text-align:right"><span>Sisa Pinjaman</span><b id="heroPinj">Rp102.500.000</b></div>
+      </div>
+    </div>
 
-  <section>
-    <h2>🏦 Simpanan &amp; Pinjaman Anda</h2>
-    <table>
-      <tr><td>Simpanan pokok (SP)</td><td id="sp">Rp15.000</td></tr>
-      <tr><td>Simpanan wajib (SW)</td><td id="sw">Rp38.461.000</td></tr>
-      <tr><td>Simpanan manasuka (SWK 2024)</td><td id="swk">Rp9.927.129</td></tr>
-      <tr><td>Simpanan hari raya (SHR)</td><td id="shr">Rp0</td></tr>
-      <tr><td><b>Total simpanan</b></td><td><b id="totalSimp">Rp48.403.129</b></td></tr>
-      <tr><td>Sisa pinjaman</td><td id="pinj">Rp102.500.000</td></tr>
-    </table>
-  </section>
+    <div class="quick-grid">
+      <div class="quick-item" onclick="goTab('keuangan')"><span class="qi">💰</span>Rincian</div>
+      <div class="quick-item" onclick="goTab('koperasi')"><span class="qi">📊</span>Koperasi</div>
+      <div class="quick-item" onclick="goTab('album')"><span class="qi">📸</span>Album</div>
+      <div class="quick-item" onclick="goTab('laporan')"><span class="qi">📋</span>Laporan</div>
+    </div>
 
-  <section id="koperasi">
-    <h2>📊 Koperasi Kita (2024 → 2025)</h2>
-    <div class="chart-row">
-      <div class="chart-head"><span>Total Aset</span><span>Rp3,12 M → Rp3,10 M</span></div>
-      <div class="bars">
+    <div class="card">
+      <h2>📅 Undangan RAT 2025</h2>
+      <p style="margin:0 0 6px;font-size:.92rem"><b>Sabtu, 24 Januari 2026 • 08.00 WIB – selesai</b></p>
+      <p style="margin:0 0 10px;font-size:.86rem;color:var(--mut)">Wisma Asri (Tien Cathering), Jl. Ketuhu No. 48 Purbalingga</p>
+      <button type="button" class="gold-btn" id="hadir">Konfirmasi Hadir</button>
+    </div>
+  </div>
+
+  <!-- TAB 2: KEUANGAN -->
+  <div class="tab-pane" id="tab-keuangan">
+    <div class="card">
+      <h2>💰 DKA 2025 Anda</h2>
+      <p class="big" id="dkaTotal">Rp2.965.269</p>
+      <table>
+        <tr><td>DKA Jasa (40%)</td><td id="dkaJasa">Rp1.582.844</td></tr>
+        <tr><td>DKA Simpanan (60%)</td><td id="dkaSimpan">Rp1.382.426</td></tr>
+      </table>
+      <p style="margin:10px 0 0"><small>Referensi Pembagian SHU Tahun 2024: <b id="shu2024">Rp599.166</b></small></p>
+    </div>
+    <div class="card">
+      <h2>🏦 Rincian Simpanan &amp; Pinjaman</h2>
+      <table>
+        <tr><td>Simpanan Pokok (SP)</td><td id="sp">Rp15.000</td></tr>
+        <tr><td>Simpanan Wajib (SW)</td><td id="sw">Rp38.461.000</td></tr>
+        <tr><td>Simpanan Manasuka (SWK 2024)</td><td id="swk">Rp9.927.129</td></tr>
+        <tr><td>Simpanan Hari Raya (SHR)</td><td id="shr">Rp0</td></tr>
+        <tr><td><b>Total Simpanan</b></td><td><b id="totalSimp">Rp48.403.129</b></td></tr>
+        <tr><td>Sisa Pinjaman</td><td id="pinj">Rp102.500.000</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- TAB 3: KOPERASI -->
+  <div class="tab-pane" id="tab-koperasi">
+    <div class="card">
+      <h2>📊 Kinerja Koperasi (2024 → 2025)</h2>
+      <div class="chart-row">
+        <div class="chart-head"><span>Total Aset</span><span>3,12 M → 3,10 M</span></div>
         <div class="bar-wrap">2024 <div class="bar y24"><i style="width:100%"></i></div></div>
         <div class="bar-wrap">2025 <div class="bar y25"><i style="width:99%"></i></div></div>
       </div>
-    </div>
-    <div class="chart-row">
-      <div class="chart-head"><span>Pendapatan (sebelum PPh)</span><span>Rp176,7 jt → Rp174,7 jt</span></div>
-      <div class="bars">
+      <div class="chart-row">
+        <div class="chart-head"><span>Pendapatan (sblm PPh)</span><span>176,7 jt → 174,7 jt</span></div>
         <div class="bar-wrap">2024 <div class="bar y24"><i style="width:100%"></i></div></div>
         <div class="bar-wrap">2025 <div class="bar y25"><i style="width:98.8%"></i></div></div>
       </div>
-    </div>
-    <div class="chart-row">
-      <div class="chart-head"><span>SHU (setelah PPh)</span><span>Rp38,6 jt → Rp38,9 jt</span></div>
-      <div class="bars">
+      <div class="chart-row">
+        <div class="chart-head"><span>SHU (setelah PPh)</span><span>38,6 jt → 38,9 jt</span></div>
         <div class="bar-wrap">2024 <div class="bar y24"><i style="width:99%"></i></div></div>
         <div class="bar-wrap">2025 <div class="bar y25"><i style="width:100%"></i></div></div>
       </div>
-    </div>
-    <div class="chart-row">
-      <div class="chart-head"><span>Jumlah Anggota</span><span>96 → 91 orang</span></div>
-      <div class="bars">
+      <div class="chart-row">
+        <div class="chart-head"><span>Jumlah Anggota</span><span>96 → 91 orang</span></div>
         <div class="bar-wrap">2024 <div class="bar y24"><i style="width:100%"></i></div></div>
         <div class="bar-wrap">2025 <div class="bar y25"><i style="width:94.8%"></i></div></div>
       </div>
     </div>
-  </section>
-
-  <section id="album">
-    <h2>📸 Kilas Balik RAT 2025</h2>
-    <p style="margin:0 0 10px"><small>Geser ke samping atau ketuk foto untuk memperbesar.</small></p>
-    <div class="album" id="galeriContainer"></div>
-  </section>
-
-  <section id="laporan">
-    <h2>📋 Buku Lengkap</h2>
-    <details>
-      <summary>Laporan Pengurus</summary>
-      <p><b>Keanggotaan:</b> 91 orang (45 pria, 46 wanita); 9 keluar dan 4 masuk selama 2025.</p>
-      <p><b>Pengurus 2025–2027:</b> Ketua Agung Pamuji, S.Pd; Sekretaris Nur Romlah, S.Pd; Bendahara Sudiyarti, S.Pd; Pembantu Teti Ma'arifatun.</p>
-      <p><b>Usaha Simpan Pinjam:</b> Bunga 0,7% menurun/bulan. Total penyaluran pinjaman 2025 sebesar <b>Rp1.895.976.370</b>.</p>
-    </details>
-    <details>
-      <summary>Laporan Pengawas</summary>
-      <p><b>Pengawas:</b> Dra. Sri Mularsih dan Sepudin Zupri, S.Kom.</p>
-      <p><b>Hasil:</b> Pengelolaan koperasi berjalan baik, tertib, dan sesuai keputusan RAT. Likuiditas 785,18%, Solvabilitas 104,26%, Rentabilitas 2,00%.</p>
-      <p><b>Saran:</b> Penggunaan aplikasi pembukuan digital, ketertiban setor anggota, dan diklat koperasi untuk regenerasi.</p>
-    </details>
-    <details>
-      <summary>Neraca &amp; Laporan SHU (2025)</summary>
+    <div class="card">
+      <h2>📋 Ringkasan Neraca &amp; SHU 2025</h2>
       <table>
         <tr><td>Kas &amp; Bank</td><td>Rp1.029.534.568</td></tr>
         <tr><td>Piutang Angsuran</td><td>Rp2.052.313.494</td></tr>
@@ -311,35 +315,65 @@ details p,details table{margin-top:8px;font-size:.88rem}
         <tr><td>Jasa Bank (sudah kena PPh)</td><td>Rp6.724.903</td></tr>
         <tr><td><b>SHU Tahun Buku 2025</b></td><td><b>Rp38.947.411</b></td></tr>
       </table>
-    </details>
-    <details>
-      <summary>Rencana Kerja &amp; Anggaran 2026</summary>
-      <p><b>Program:</b> Menghimpun SHR &amp; Simpanan Wajib Rp200.000/bln, DKA 0,4%, jasa USP 0,6%, serta rencana perpanjangan tenor pinjaman hingga 8 tahun (maks. 5× simpanan).</p>
-      <p><b>RAPB 2026:</b> Target pendapatan sebelum PPh Rp158.614.307, biaya Rp118.540.000, target SHU setelah PPh <b>Rp39.313.735</b>.</p>
-    </details>
-  </section>
-
-  <section id="kuesioner">
-    <h2>✍️ Usul atau Pertanyaan</h2>
-    <div class="radio-pills">
-      <div><input type="radio" name="sikap" id="s1" value="Setuju" checked><label for="s1">Setuju</label></div>
-      <div><input type="radio" name="sikap" id="s2" value="Dengan Catatan"><label for="s2">Dengan Catatan</label></div>
-      <div><input type="radio" name="sikap" id="s3" value="Menolak"><label for="s3">Menolak</label></div>
     </div>
-    <textarea id="usul" rows="3" aria-label="Usul atau pertanyaan" placeholder="Tulis saran atau tanggapan Anda untuk Laporan Pengurus, Pengawas, atau RAPB 2026..."></textarea>
-    <button type="button" id="kirim">Kirim Usul</button>
-    <p id="usulStatus" style="font-size:.84rem;color:var(--main);margin:6px 0 0"></p>
-  </section>
-</div>
-</main>
+  </div>
 
-<!-- STICKY BOTTOM NAV -->
-<nav class="bottom-nav" id="bottomNav" hidden>
-  <a class="nav-item active" href="#beranda"><span class="icon">🏠</span><span>Beranda</span></a>
-  <a class="nav-item" href="#keuangan"><span class="icon">💰</span><span>Keuangan</span></a>
-  <a class="nav-item" href="#koperasi"><span class="icon">📊</span><span>Koperasi</span></a>
-  <a class="nav-item" href="#album"><span class="icon">📸</span><span>Album</span></a>
-  <a class="nav-item" href="#laporan"><span class="icon">📋</span><span>Laporan</span></a>
+  <!-- TAB 4: ALBUM -->
+  <div class="tab-pane" id="tab-album">
+    <div class="card">
+      <h2>📸 Galeri Foto RAT 2025</h2>
+      <p style="margin:0 0 12px"><small>Ketuk salah satu foto untuk memperbesar.</small></p>
+      <div class="gal-grid" id="galeriGrid"></div>
+    </div>
+  </div>
+
+  <!-- TAB 5: LAPORAN & USUL -->
+  <div class="tab-pane" id="tab-laporan">
+    <div class="card">
+      <h2>📋 Buku Laporan Lengkap</h2>
+      <details open>
+        <summary>Laporan Pengurus</summary>
+        <p><b>Keanggotaan:</b> 91 orang (45 pria, 46 wanita); 9 keluar dan 4 masuk selama 2025.</p>
+        <p><b>Pengurus 2025–2027:</b> Ketua Agung Pamuji, S.Pd; Sekretaris Nur Romlah, S.Pd; Bendahara Sudiyarti, S.Pd; Pembantu Teti Ma'arifatun.</p>
+        <p><b>Usaha Simpan Pinjam:</b> Bunga 0,7% menurun/bulan. Total penyaluran pinjaman 2025 sebesar <b>Rp1.895.976.370</b>.</p>
+      </details>
+      <details>
+        <summary>Laporan Pengawas</summary>
+        <p><b>Pengawas:</b> Dra. Sri Mularsih dan Sepudin Zupri, S.Kom.</p>
+        <p><b>Hasil:</b> Pengelolaan koperasi berjalan baik, tertib, dan sesuai keputusan RAT. Likuiditas 785,18%, Solvabilitas 104,26%, Rentabilitas 2,00%.</p>
+        <p><b>Saran:</b> Penggunaan aplikasi pembukuan digital, ketertiban setor anggota, dan diklat koperasi untuk regenerasi.</p>
+      </details>
+      <details>
+        <summary>Rencana Kerja &amp; Anggaran 2026</summary>
+        <p><b>Program:</b> Menghimpun SHR &amp; Simpanan Wajib Rp200.000/bln, DKA 0,4%, jasa USP 0,6%, serta rencana perpanjangan tenor pinjaman hingga 8 tahun (maks. 5× simpanan).</p>
+        <p><b>RAPB 2026:</b> Target pendapatan sebelum PPh Rp158.614.307, biaya Rp118.540.000, target SHU setelah PPh <b>Rp39.313.735</b>.</p>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2>✍️ Usul atau Kuesioner</h2>
+      <div class="radio-pills">
+        <div><input type="radio" name="sikap" id="s1" value="Setuju" checked><label for="s1">Setuju</label></div>
+        <div><input type="radio" name="sikap" id="s2" value="Dengan Catatan"><label for="s2">Dengan Catatan</label></div>
+        <div><input type="radio" name="sikap" id="s3" value="Menolak"><label for="s3">Menolak</label></div>
+      </div>
+      <textarea id="usul" rows="3" placeholder="Tulis saran atau tanggapan Anda..."></textarea>
+      <button type="button" id="kirim">Kirim Usul</button>
+      <p id="usulStatus" style="font-size:.82rem;color:var(--main);margin:6px 0 0"></p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- BOTTOM TAB BAR -->
+<nav class="tabbar" id="tabbar" hidden>
+  <div class="tabbar-inner">
+    <button type="button" class="tab-btn active" data-tab="beranda" onclick="goTab('beranda')"><span class="ti">🏠</span><span>Beranda</span></button>
+    <button type="button" class="tab-btn" data-tab="keuangan" onclick="goTab('keuangan')"><span class="ti">💰</span><span>Keuangan</span></button>
+    <button type="button" class="tab-btn" data-tab="koperasi" onclick="goTab('koperasi')"><span class="ti">📊</span><span>Koperasi</span></button>
+    <button type="button" class="tab-btn" data-tab="album" onclick="goTab('album')"><span class="ti">📸</span><span>Album</span></button>
+    <button type="button" class="tab-btn" data-tab="laporan" onclick="goTab('laporan')"><span class="ti">📋</span><span>Laporan</span></button>
+  </div>
 </nav>
 
 <!-- LIGHTBOX -->
@@ -356,6 +390,14 @@ details p,details table{margin-top:8px;font-size:.88rem}
 <script>
 const $=i=>document.getElementById(i);
 
+function goTab(name){
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  $('tab-'+name).classList.add('active');
+  document.querySelector(`.tab-btn[data-tab="${name}"]`).classList.add('active');
+  scrollTo({top:0,behavior:'smooth'});
+}
+
 const galeriFoto=[
   {src:'DSC09757.JPG',cap:'Dokumentasi RAT 2025'},
   {src:'DSC09758.JPG',cap:'Dokumentasi RAT 2025'},
@@ -368,6 +410,25 @@ const galeriFoto=[
   {src:'DSC09861.JPG',cap:'Persiapan panggung utama & layar sidang'},
   {src:'DSC09863.JPG',cap:'Perbincangan santai antar anggota'}
 ];
+
+let lbIdx=0;
+const grid=$('galeriGrid');
+galeriFoto.forEach((f,i)=>{
+  const fig=document.createElement('figure');
+  fig.innerHTML=`<img src="${f.src}" alt="${f.cap}" loading="lazy"><figcaption>${f.cap}</figcaption>`;
+  fig.onclick=()=>openLB(i);
+  grid.appendChild(fig);
+});
+function openLB(i){
+  lbIdx=(i+galeriFoto.length)%galeriFoto.length;
+  $('lbImg').src=galeriFoto[lbIdx].src;
+  $('lbCap').textContent=`(${lbIdx+1}/${galeriFoto.length}) ${galeriFoto[lbIdx].cap}`;
+  $('lightbox').hidden=false;
+}
+$('lbPrev').onclick=()=>openLB(lbIdx-1);
+$('lbNext').onclick=()=>openLB(lbIdx+1);
+$('lbClose').onclick=()=>{$('lightbox').hidden=true};
+$('lightbox').onclick=e=>{if(e.target===$('lightbox'))$('lightbox').hidden=true};
 
 const anggotaDemo={
   '25':{nama:'Drs. Sukamto, M.Pd',dka:'Rp1.226.477',dkaJ:'Rp0',dkaS:'Rp1.226.477',shu24:'Rp137.172',sp:'Rp15.000',sw:'Rp39.095.800',swk:'Rp3.745.158',shr:'Rp86.900',tot:'Rp42.942.858',pinj:'Rp0'},
@@ -463,33 +524,14 @@ const anggotaDemo={
   '258':{nama:'Miftah Iskandar',dka:'Rp28.989',dkaJ:'Rp0',dkaS:'Rp28.989',shu24:'-',sp:'Rp15.000',sw:'Rp1.000.000',swk:'Rp0',shr:'Rp0',tot:'Rp1.015.000',pinj:'Rp3.000.000'}
 };
 
-// Render Gallery
-let lbIdx=0;
-const gal=$('galeriContainer');
-galeriFoto.forEach((f,i)=>{
-  const fig=document.createElement('figure');
-  fig.innerHTML=`<img src="${f.src}" alt="${f.cap}" loading="lazy"><figcaption>${f.cap}</figcaption>`;
-  fig.onclick=()=>openLB(i);
-  gal.appendChild(fig);
-});
-
-function openLB(i){
-  lbIdx=(i+galeriFoto.length)%galeriFoto.length;
-  $('lbImg').src=galeriFoto[lbIdx].src;
-  $('lbCap').textContent=`(${lbIdx+1}/${galeriFoto.length}) ${galeriFoto[lbIdx].cap}`;
-  $('lightbox').hidden=false;
-}
-$('lbPrev').onclick=()=>openLB(lbIdx-1);
-$('lbNext').onclick=()=>openLB(lbIdx+1);
-$('lbClose').onclick=()=>{$('lightbox').hidden=true};
-$('lightbox').onclick=e=>{if(e.target===$('lightbox'))$('lightbox').hidden=true};
-
-// Login
 function masuk(n){
   const d=anggotaDemo[n];
   if(!d)return false;
   $('nama').textContent=d.nama;
   $('nak').textContent=n;
+  $('heroSimp').textContent=d.tot;
+  $('heroDka').textContent=d.dka;
+  $('heroPinj').textContent=d.pinj;
   $('dkaTotal').textContent=d.dka;
   $('dkaJasa').textContent=d.dkaJ;
   $('dkaSimpan').textContent=d.dkaS;
@@ -502,38 +544,28 @@ function masuk(n){
   $('pinj').textContent=d.pinj;
   $('login').hidden=true;
   $('isi').hidden=false;
-  $('bottomNav').hidden=false;
-  scrollTo(0,0);
+  $('tabbar').hidden=false;
+  goTab('beranda');
   return true;
 }
 
 $('buka').onclick=()=>{
   const n=$('no').value.trim(),p=$('pin').value.trim();
-  if(p==='123456'&&masuk(n)){
-    $('err').textContent='';
-  }else{
-    $('err').textContent='NAK atau PIN salah. Masukkan NAK anggota yang valid dan PIN 123456.';
-  }
+  if(p==='123456'&&masuk(n)){$('err').textContent='';}
+  else{$('err').textContent='NAK atau PIN salah. Coba NAK 105 dan PIN 123456.';}
 };
 $('demoBtn').onclick=()=>{ $('no').value='105'; $('pin').value='123456'; masuk('105'); };
 $('keluar').onclick=()=>{
-  $('isi').hidden=true;$('bottomNav').hidden=true;$('login').hidden=false;
-  $('no').value='';$('pin').value='';$('err').textContent='';scrollTo(0,0);
+  $('isi').hidden=true;$('tabbar').hidden=true;$('login').hidden=false;
+  $('no').value='';$('pin').value='';$('err').textContent='';
 };
 $('cetak').onclick=()=>window.print();
-
-const h=Math.ceil((new Date('2026-01-24T08:00:00+07:00')-Date.now())/864e5);
-$('hitung').textContent=h>0?h+' hari lagi':'Acara telah dilaksanakan';
 $('hadir').onclick=e=>e.target.textContent='✓ Hadir Tercatat';
 $('kirim').onclick=()=>{
   const v=$('usul').value.trim();
   const s=document.querySelector('input[name="sikap"]:checked').value;
-  if(v){
-    $('usul').value='';
-    $('usulStatus').textContent=`Tanggapan "${s}" berhasil dikirim (simulasi).`;
-  }else{
-    $('usulStatus').textContent='Silakan tulis saran atau tanggapan terlebih dahulu.';
-  }
+  if(v){$('usul').value='';$('usulStatus').textContent=`Tanggapan "${s}" berhasil dikirim (simulasi).`;}
+  else{$('usulStatus').textContent='Silakan tulis saran terlebih dahulu.';}
 };
 </script>
 </body>
